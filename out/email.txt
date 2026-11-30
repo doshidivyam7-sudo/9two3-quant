@@ -1,12 +1,16 @@
-9two3 Quant Desk — post-close run, 2026-11-27
-Regime: Bull (mid/small-cap index +1.3% vs 200-day avg)
-Paper book: Rs 100,009 (+0.01% since start), 1 positions, cash Rs 91,544
+9two3 Quant Desk — pre-close run, 2026-11-30
+Regime: Bull (mid/small-cap index +2.0% vs 200-day avg)
+Paper book: Rs 99,913 (-0.09% since start), 1 positions, cash Rs 91,544
 
 ACTIONS
-- Filled at today's close: BUY 13 SUPRIYA [BTST (overnight)] ref Rs 651.60, stop Rs 615.00, risk Rs 476
-    Why: Gap-up of 4%+ holding on heavy volume. Sell into tomorrow's close
+- Today, last 30 min: SELL 13 SUPRIYA [BTST (overnight)] ref Rs 643.75
+    Why: BTST exit at next-day close.
+- Today, last 30 min: BUY 37 URBANCO [Swing (≈4 weeks)] ref Rs 186.10, stop Rs 166.15, risk Rs 738
+    Why: Fresh 52-week high on volume. Time stop around 2026-12-07 (5 sessions); exit earlier on an avoid signal or a close below the stop
+- Today, last 30 min: BUY 2 HAL [Swing (≈4 weeks)] ref Rs 5,248.00, stop Rs 4,909.41, risk Rs 677
+    Why: Fresh 52-week high on volume. Time stop around 2026-12-07 (5 sessions); exit earlier on an avoid signal or a close below the stop
 
 OPEN POSITIONS
-- SUPRIYA [BTST (overnight)] 13 @ 651.20 → 651.20 (+0.0%), stop 615.00, 1 sessions left
+- SUPRIYA [BTST (overnight)] 13 @ 651.20 → 643.75 (-1.1%), stop 615.00, 1 sessions left
 
 Model suggestions for your own decisions, not advice. You place every order yourself.
