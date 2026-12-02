@@ -3,7 +3,8 @@
 CAPITAL = 100_000            # starting paper capital, Rs
 
 # Risk per trade as a share of current equity (the loss if the stop is hit)
-RISK = {"positional": 0.010, "swing": 0.0075, "btst": 0.005}
+# Doubled swing and BTST risk (Div, 2 Dec 2026); was swing 0.0075, btst 0.005
+RISK = {"positional": 0.010, "swing": 0.015, "btst": 0.010}
 BEAR_RISK_MULT = 0.5         # positional risk is halved in a bear regime
 
 # How many positions at once
