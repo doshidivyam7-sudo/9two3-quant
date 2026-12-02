@@ -1,7 +1,7 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-02",
  "partial": true,
- "generated_at": "2026-11-30T14:44+05:30",
+ "generated_at": "2026-12-02T14:44+05:30",
  "orders": [
   {
    "action": "SELL",
@@ -12,23 +12,13 @@
   },
   {
    "action": "BUY",
-   "ticker": "URBANCO",
+   "ticker": "TIMETECHNO",
    "book": "swing",
    "shares": 37,
-   "px": 186.10000610351562,
-   "stop": 166.15,
+   "px": 215.6999969482422,
+   "stop": 195.58,
    "reason": "Fresh 52-week high on volume",
-   "rvol": 6.2
-  },
-  {
-   "action": "BUY",
-   "ticker": "HAL",
-   "book": "swing",
-   "shares": 2,
-   "px": 5248.0,
-   "stop": 4909.41,
-   "reason": "Fresh 52-week high on volume",
-   "rvol": 4.2
+   "rvol": 3.5
   }
  ]
 }
