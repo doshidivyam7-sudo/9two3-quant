@@ -1,7 +1,7 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-04",
  "partial": true,
- "generated_at": "2026-12-02T14:44+05:30",
+ "generated_at": "2026-12-04T14:43+05:30",
  "orders": [
   {
    "action": "SELL",
@@ -12,13 +12,13 @@
   },
   {
    "action": "BUY",
-   "ticker": "TIMETECHNO",
+   "ticker": "PARAS",
    "book": "swing",
-   "shares": 37,
-   "px": 215.6999969482422,
-   "stop": 195.58,
+   "shares": 10,
+   "px": 1544.300048828125,
+   "stop": 1398.05,
    "reason": "Fresh 52-week high on volume",
-   "rvol": 3.5
+   "rvol": 47.3
   }
  ]
 }
