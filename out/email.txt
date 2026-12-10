@@ -1,17 +1,18 @@
-9two3 Quant Desk — pre-close run, 2026-12-04
-Regime: Bull (mid/small-cap index +1.4% vs 200-day avg)
-Paper book: Rs 100,228 (+0.23% since start), 1 positions, cash Rs 91,544
+9two3 Quant Desk — pre-close run, 2026-12-10
+Regime: Bull (mid/small-cap index +1.9% vs 200-day avg)
+Paper book: Rs 100,696 (+0.70% since start), 1 positions, cash Rs 91,544
 
 ACTIONS
-- Today, last 30 min: SELL 13 SUPRIYA [BTST (overnight)] ref Rs 668.00
+- Today, last 30 min: SELL 13 SUPRIYA [BTST (overnight)] ref Rs 704.00
     Why: BTST exit at next-day close.
-- Today, last 30 min: BUY 10 PARAS [Swing (≈4 weeks)] ref Rs 1,544.30, stop Rs 1,398.05, risk Rs 1,463
-    Why: Fresh 52-week high on volume. Time stop around 2026-12-11 (5 sessions); exit earlier on an avoid signal or a close below the stop
+- Today, last 30 min: BUY 12 NH [Swing (≈4 weeks)] ref Rs 2,089.40, stop Rs 1,964.44, risk Rs 1,500
+    Why: Fresh 52-week high on volume. Time stop around 2026-12-17 (5 sessions); exit earlier on an avoid signal or a close below the stop
 
 OPEN POSITIONS
-- SUPRIYA [BTST (overnight)] 13 @ 651.20 → 668.00 (+2.6%), stop 615.00, 1 sessions left
+- SUPRIYA [BTST (overnight)] 13 @ 651.20 → 704.00 (+8.1%), stop 615.00, 1 sessions left
 
 Model suggestions for your own decisions, not advice. You place every order yourself.
 
 ALSO SEEN IN SMALLER COMPANIES (under Rs 5,000 cr; for information only, not traded: in the 10-year test these lowered returns)
-- fresh 52-week high: PARAGMILK, DALMIASUG
+- BTST gap-and-hold: KOLTEPATIL, EMUDHRA
+- fresh 52-week high: CHEMPLASTS

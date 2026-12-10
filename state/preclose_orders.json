@@ -1,7 +1,7 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-10",
  "partial": true,
- "generated_at": "2026-12-04T14:43+05:30",
+ "generated_at": "2026-12-10T14:40+05:30",
  "orders": [
   {
    "action": "SELL",
@@ -12,13 +12,13 @@
   },
   {
    "action": "BUY",
-   "ticker": "PARAS",
+   "ticker": "NH",
    "book": "swing",
-   "shares": 10,
-   "px": 1544.300048828125,
-   "stop": 1398.05,
+   "shares": 12,
+   "px": 2089.39990234375,
+   "stop": 1964.44,
    "reason": "Fresh 52-week high on volume",
-   "rvol": 47.3
+   "rvol": 2.3
   }
  ]
 }
