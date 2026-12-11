@@ -1,18 +1,20 @@
-9two3 Quant Desk — pre-close run, 2026-12-10
-Regime: Bull (mid/small-cap index +1.9% vs 200-day avg)
-Paper book: Rs 100,696 (+0.70% since start), 1 positions, cash Rs 91,544
+9two3 Quant Desk — pre-close run, 2026-12-11
+Regime: Bull (mid/small-cap index +1.5% vs 200-day avg)
+Paper book: Rs 101,044 (+1.04% since start), 1 positions, cash Rs 91,544
 
 ACTIONS
-- Today, last 30 min: SELL 13 SUPRIYA [BTST (overnight)] ref Rs 704.00
+- Today, last 30 min: SELL 13 SUPRIYA [BTST (overnight)] ref Rs 730.80
     Why: BTST exit at next-day close.
-- Today, last 30 min: BUY 12 NH [Swing (≈4 weeks)] ref Rs 2,089.40, stop Rs 1,964.44, risk Rs 1,500
-    Why: Fresh 52-week high on volume. Time stop around 2026-12-17 (5 sessions); exit earlier on an avoid signal or a close below the stop
+- Today, last 30 min: BUY 20 BANCOINDIA [Swing (≈4 weeks)] ref Rs 809.60, stop Rs 734.74, risk Rs 1,497
+    Why: Fresh 52-week high on volume. Time stop around 2026-12-18 (5 sessions); exit earlier on an avoid signal or a close below the stop
+- Today, last 30 min: BUY 17 JUBLPHARMA [Swing (≈4 weeks)] ref Rs 1,114.35, stop Rs 1,025.31, risk Rs 1,514
+    Why: Fresh 52-week high on volume. Time stop around 2026-12-18 (5 sessions); exit earlier on an avoid signal or a close below the stop
 
 OPEN POSITIONS
-- SUPRIYA [BTST (overnight)] 13 @ 651.20 → 704.00 (+8.1%), stop 615.00, 1 sessions left
+- SUPRIYA [BTST (overnight)] 13 @ 651.20 → 730.80 (+12.2%), stop 615.00, 1 sessions left
 
 Model suggestions for your own decisions, not advice. You place every order yourself.
 
 ALSO SEEN IN SMALLER COMPANIES (under Rs 5,000 cr; for information only, not traded: in the 10-year test these lowered returns)
-- BTST gap-and-hold: KOLTEPATIL, EMUDHRA
-- fresh 52-week high: CHEMPLASTS
+- BTST gap-and-hold: ORICONENT
+- fresh 52-week high: HIKAL, FAZE3Q
