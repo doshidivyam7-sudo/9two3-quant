@@ -1,7 +1,7 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-14",
  "partial": true,
- "generated_at": "2026-12-11T14:40+05:30",
+ "generated_at": "2026-12-14T14:40+05:30",
  "orders": [
   {
    "action": "SELL",
@@ -12,23 +12,43 @@
   },
   {
    "action": "BUY",
-   "ticker": "BANCOINDIA",
+   "ticker": "AJAXENGG",
    "book": "swing",
-   "shares": 20,
-   "px": 809.5999755859375,
-   "stop": 734.74,
+   "shares": 27,
+   "px": 648.9500122070312,
+   "stop": 593.16,
    "reason": "Fresh 52-week high on volume",
-   "rvol": 253.1
+   "rvol": 17.0
   },
   {
    "action": "BUY",
-   "ticker": "JUBLPHARMA",
+   "ticker": "GOKEX",
    "book": "swing",
-   "shares": 17,
-   "px": 1114.3499755859375,
-   "stop": 1025.31,
+   "shares": 15,
+   "px": 918.0,
+   "stop": 821.07,
    "reason": "Fresh 52-week high on volume",
-   "rvol": 12.5
+   "rvol": 15.2
+  },
+  {
+   "action": "BUY",
+   "ticker": "ENDURANCE",
+   "book": "btst",
+   "shares": 8,
+   "px": 2991.0,
+   "stop": 2915.0,
+   "reason": "Gap-up of 4%+ holding on heavy volume",
+   "rvol": 45.7
+  },
+  {
+   "action": "BUY",
+   "ticker": "PATANJALI",
+   "book": "btst",
+   "shares": 66,
+   "px": 354.04998779296875,
+   "stop": 339.0,
+   "reason": "Gap-up of 4%+ holding on heavy volume",
+   "rvol": 8.6
   }
  ]
 }
