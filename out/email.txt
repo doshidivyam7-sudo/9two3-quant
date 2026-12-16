@@ -1,24 +1,20 @@
-9two3 Quant Desk — pre-close run, 2026-12-14
-Regime: Bull (mid/small-cap index +1.4% vs 200-day avg)
-Paper book: Rs 100,666 (+0.67% since start), 1 positions, cash Rs 91,544
+9two3 Quant Desk — pre-close run, 2026-12-16
+Regime: Bull (mid/small-cap index +0.5% vs 200-day avg)
+Paper book: Rs 100,604 (+0.60% since start), 1 positions, cash Rs 91,544
 
 ACTIONS
-- Today, last 30 min: SELL 13 SUPRIYA [BTST (overnight)] ref Rs 701.70
+- Today, last 30 min: SELL 13 SUPRIYA [BTST (overnight)] ref Rs 696.95
     Why: BTST exit at next-day close.
-- Today, last 30 min: BUY 27 AJAXENGG [Swing (≈4 weeks)] ref Rs 648.95, stop Rs 593.16, risk Rs 1,506
-    Why: Fresh 52-week high on volume. Time stop around 2026-12-21 (5 sessions); exit earlier on an avoid signal or a close below the stop
-- Today, last 30 min: BUY 15 GOKEX [Swing (≈4 weeks)] ref Rs 918.00, stop Rs 821.07, risk Rs 1,454
-    Why: Fresh 52-week high on volume. Time stop around 2026-12-21 (5 sessions); exit earlier on an avoid signal or a close below the stop
-- Today, last 30 min: BUY 8 ENDURANCE [BTST (overnight)] ref Rs 2,991.00, stop Rs 2,915.00, risk Rs 608
-    Why: Gap-up of 4%+ holding on heavy volume. Sell into tomorrow's close
-- Today, last 30 min: BUY 66 PATANJALI [BTST (overnight)] ref Rs 354.05, stop Rs 339.00, risk Rs 993
-    Why: Gap-up of 4%+ holding on heavy volume. Sell into tomorrow's close
+- Today, last 30 min: BUY 3 DATAPATTNS [Swing (≈4 weeks)] ref Rs 4,954.10, stop Rs 4,459.83, risk Rs 1,483
+    Why: Fresh 52-week high on volume. Time stop around 2026-12-23 (5 sessions); exit earlier on an avoid signal or a close below the stop
+- Today, last 30 min: BUY 22 ASTERDM [Swing (≈4 weeks)] ref Rs 874.10, stop Rs 807.19, risk Rs 1,472
+    Why: Fresh 52-week high on volume. Time stop around 2026-12-23 (5 sessions); exit earlier on an avoid signal or a close below the stop
 
 OPEN POSITIONS
-- SUPRIYA [BTST (overnight)] 13 @ 651.20 → 701.70 (+7.8%), stop 615.00, 1 sessions left
+- SUPRIYA [BTST (overnight)] 13 @ 651.20 → 696.95 (+7.0%), stop 615.00, 1 sessions left
 
 Model suggestions for your own decisions, not advice. You place every order yourself.
 
 ALSO SEEN IN SMALLER COMPANIES (under Rs 5,000 cr; for information only, not traded: in the 10-year test these lowered returns)
-- BTST gap-and-hold: IVALUE
-- fresh 52-week high: IVALUE
+- BTST gap-and-hold: BAJAJHCARE
+- fresh 52-week high: BAJAJHCARE, QUICKHEAL, PATELRMART

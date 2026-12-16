@@ -1,7 +1,7 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-16",
  "partial": true,
- "generated_at": "2026-12-14T14:40+05:30",
+ "generated_at": "2026-12-16T14:41+05:30",
  "orders": [
   {
    "action": "SELL",
@@ -12,43 +12,23 @@
   },
   {
    "action": "BUY",
-   "ticker": "AJAXENGG",
+   "ticker": "DATAPATTNS",
    "book": "swing",
-   "shares": 27,
-   "px": 648.9500122070312,
-   "stop": 593.16,
+   "shares": 3,
+   "px": 4954.10009765625,
+   "stop": 4459.83,
    "reason": "Fresh 52-week high on volume",
-   "rvol": 17.0
+   "rvol": 11.9
   },
   {
    "action": "BUY",
-   "ticker": "GOKEX",
+   "ticker": "ASTERDM",
    "book": "swing",
-   "shares": 15,
-   "px": 918.0,
-   "stop": 821.07,
+   "shares": 22,
+   "px": 874.0999755859375,
+   "stop": 807.19,
    "reason": "Fresh 52-week high on volume",
-   "rvol": 15.2
-  },
-  {
-   "action": "BUY",
-   "ticker": "ENDURANCE",
-   "book": "btst",
-   "shares": 8,
-   "px": 2991.0,
-   "stop": 2915.0,
-   "reason": "Gap-up of 4%+ holding on heavy volume",
-   "rvol": 45.7
-  },
-  {
-   "action": "BUY",
-   "ticker": "PATANJALI",
-   "book": "btst",
-   "shares": 66,
-   "px": 354.04998779296875,
-   "stop": 339.0,
-   "reason": "Gap-up of 4%+ holding on heavy volume",
-   "rvol": 8.6
+   "rvol": 2.2
   }
  ]
 }
