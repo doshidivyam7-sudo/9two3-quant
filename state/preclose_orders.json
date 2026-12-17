@@ -1,34 +1,34 @@
 {
  "date": "2026-12-17",
  "partial": true,
- "generated_at": "2026-12-17T14:40+05:30",
+ "generated_at": "2026-12-17T14:52+05:30",
  "orders": [
   {
    "action": "SELL",
    "ticker": "SUPRIYA",
    "book": "btst",
-   "shares": 13,
+   "shares": 130,
    "reason": "BTST exit at next-day close"
   },
   {
    "action": "BUY",
    "ticker": "SETL",
    "book": "swing",
-   "shares": 30,
+   "shares": 200,
    "px": 501.79998779296875,
    "stop": 451.72,
    "reason": "Fresh 52-week high on volume",
-   "rvol": 3.6
+   "rvol": 3.5
   },
   {
    "action": "BUY",
    "ticker": "ITCHOTELS",
    "book": "swing",
-   "shares": 99,
-   "px": 204.0,
-   "stop": 188.81,
+   "shares": 490,
+   "px": 204.8300018310547,
+   "stop": 189.64,
    "reason": "Fresh 52-week high on volume",
-   "rvol": 2.0
+   "rvol": 2.2
   }
  ]
 }

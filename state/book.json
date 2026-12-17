@@ -1,16 +1,16 @@
 {
- "cash": 91543.79697027076,
+ "cash": 915437.9697027076,
  "positions": [
   {
    "ticker": "SUPRIYA",
    "book": "btst",
    "entry_date": "2026-11-27",
    "entry_px": 651.2,
-   "shares": 13,
+   "shares": 130,
    "stop": 615.0,
    "reason": "Gap-up of 4%+ holding on heavy volume",
    "seg": "SMALL",
-   "entry_cost": 32.4,
+   "entry_cost": 324.0,
    "last_close": 651.2000122070312,
    "days_held": 0
   }
@@ -50,11 +50,11 @@
  "equity": [
   [
    "2026-11-26",
-   100021.83
+   1000218.3
   ],
   [
    "2026-11-27",
-   100009.4
+   1000094.0
   ]
  ],
  "skipped": [],

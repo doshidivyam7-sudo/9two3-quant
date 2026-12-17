@@ -1,6 +1,7 @@
 """All the knobs in one place. Change these, not the code."""
 
-CAPITAL = 100_000            # starting paper capital, Rs
+CAPITAL = 1_000_000          # starting paper capital, Rs
+# 10x capital (Div, 17 Dec 2026): was Rs 1,00,000; book scaled 10x, same % risk per trade
 
 # Risk per trade as a share of current equity (the loss if the stop is hit)
 # Doubled swing and BTST risk (Div, 2 Dec 2026); was swing 0.0075, btst 0.005
@@ -10,8 +11,9 @@ BEAR_RISK_MULT = 0.5         # positional risk is halved in a bear regime
 # How many positions at once
 # Fast-churn mode (Div, 27 Nov 2026): nothing held longer than 7 calendar days (5 sessions).
 # The 6-month momentum book is switched off; capacity goes to breakouts and BTST.
-MAX_POS = {"total": 5, "positional": 0, "swing": 2, "btst": 3}
-MAX_WEIGHT = 0.25            # no position above 25% of equity
+# More trades (Div, 17 Dec 2026): 5 swing + 5 BTST slots, was 2 + 3; weight cap 10% (was 25%) so all fit in cash
+MAX_POS = {"total": 10, "positional": 0, "swing": 5, "btst": 5}
+MAX_WEIGHT = 0.10            # no position above 10% of equity
 
 # Holding periods (trading days) — from the edge-decay study
 HOLD = {"positional": 5, "swing": 5, "btst": 1, "tom": 5, "core": 9999}
