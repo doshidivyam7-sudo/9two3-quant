@@ -7,7 +7,8 @@ from . import config as C
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / "out"
 BOOK_NAME = {"positional": "Positional (≈6 months)", "swing": "Swing (≈4 weeks)", "btst": "BTST (overnight)",
-             "tom": "Month-end window (ETF)", "core": "Core midcap ETF (bull regime)"}
+             "tom": "Month-end window (ETF)", "core": "Core midcap ETF (bull regime)",
+             "metal": "Gold/silver ETF (trend)"}
 
 
 def _approx_date(date_str, n):
@@ -32,12 +33,13 @@ def build(F, S, t, run, close_orders=None, generated_at=""):
         if px is None:
             p = next((q for q in S["positions"] if q["ticker"] == o["ticker"]), None)
             px = p.get("last_close") if p else None
-        risk = (px - o["stop"]) * o["shares"] if (o["action"] == "BUY" and o.get("stop") and px) else None
+        trend_etf = o["book"] == "metal"     # exits on the average, not a price stop
+        risk = (px - o["stop"]) * o["shares"] if (o["action"] == "BUY" and o.get("stop") and px and not trend_etf) else None
         orders.append({
             "id": f"close-{o['action']}-{o['ticker']}", "when": "Today, last 30 min" if run == "pre-close" else "Filled at today's close",
             "action": o["action"], "ticker": o["ticker"], "book": BOOK_NAME[o["book"]], "shares": int(o["shares"]),
             "ref_price": round(px, 2) if px else None, "limit": None,
-            "stop": o.get("stop"), "value": round(px * o["shares"], 0) if px else None,
+            "stop": None if trend_etf else o.get("stop"), "value": round(px * o["shares"], 0) if px else None,
             "risk_rs": round(risk, 0) if risk else None,
             "exit_plan": _exit_plan(o["book"], asof) if o["action"] == "BUY" else "",
             "reason": o["reason"]})
@@ -83,6 +85,8 @@ def _exit_plan(book, asof):
         return "Held while the regime is Bull; sold when it turns Bear or cash is needed"
     if book == "btst":
         return "Sell into tomorrow's close"
+    if book == "metal":
+        return f"Held while above its {C.METALS['sma']}-day average; sold on a close below"
     n = C.HOLD[book]
     return f"Time stop around {_approx_date(asof, n)} ({n} sessions); exit earlier on an avoid signal or a close below the stop"
 

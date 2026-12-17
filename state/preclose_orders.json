@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
  "partial": true,
- "generated_at": "2026-12-17T14:52+05:30",
+ "generated_at": "2026-12-17T15:03+05:30",
  "orders": [
   {
    "action": "SELL",
@@ -18,17 +18,67 @@
    "px": 501.79998779296875,
    "stop": 451.72,
    "reason": "Fresh 52-week high on volume",
-   "rvol": 3.5
+   "rvol": 3.4
   },
   {
    "action": "BUY",
    "ticker": "ITCHOTELS",
    "book": "swing",
-   "shares": 490,
-   "px": 204.8300018310547,
-   "stop": 189.64,
+   "shares": 491,
+   "px": 204.6999969482422,
+   "stop": 189.51,
    "reason": "Fresh 52-week high on volume",
    "rvol": 2.2
+  },
+  {
+   "action": "BUY",
+   "ticker": "GREAVESCOT",
+   "book": "positional",
+   "shares": 155,
+   "px": 382.3999938964844,
+   "stop": 317.83,
+   "bear": false,
+   "reason": "Top-up to 7 holdings: momentum/trend rank in top 5%"
+  },
+  {
+   "action": "BUY",
+   "ticker": "APLLTD",
+   "book": "positional",
+   "shares": 89,
+   "px": 1128.300048828125,
+   "stop": 1024.02,
+   "bear": false,
+   "reason": "Top-up to 7 holdings: momentum/trend rank in top 6%"
+  },
+  {
+   "action": "BUY",
+   "ticker": "GMMPFAUDLR",
+   "book": "positional",
+   "shares": 44,
+   "px": 1600.5,
+   "stop": 1372.17,
+   "bear": false,
+   "reason": "Top-up to 7 holdings: momentum/trend rank in top 7%"
+  },
+  {
+   "action": "BUY",
+   "ticker": "ICIL",
+   "book": "positional",
+   "shares": 109,
+   "px": 701.75,
+   "stop": 610.05,
+   "bear": false,
+   "reason": "Top-up to 7 holdings: momentum/trend rank in top 7%"
+  },
+  {
+   "action": "BUY",
+   "ticker": "COFORGE",
+   "book": "positional",
+   "shares": 42,
+   "px": 2255.0,
+   "stop": 2021.15,
+   "bear": false,
+   "reason": "Top-up to 7 holdings: momentum/trend rank in top 8%"
   }
  ]
 }

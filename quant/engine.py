@@ -19,6 +19,9 @@ def new_state(capital=C.CAPITAL):
             "trades": [], "equity": [], "skipped": [], "last_date": None}
 
 
+NON_EQ = ("tom", "core", "metal")   # ETF books: not counted as equity positions
+
+
 class Engine:
     def __init__(self, F, state=None):
         self.F = F
@@ -57,7 +60,7 @@ class Engine:
 
     def count(self, book=None, exclude=()):
         return sum(1 for p in self.S["positions"]
-                   if (p["book"] == book if book else p["book"] not in ("tom", "core")) and p["ticker"] not in exclude)
+                   if (p["book"] == book if book else p["book"] not in NON_EQ) and p["ticker"] not in exclude)
 
     def days_held(self, p, t):
         t0 = self._t_of(p["entry_date"])
@@ -126,7 +129,7 @@ class Engine:
         orders, selling = [], set()
         k, left = self.month_pos(t)
         for p in S["positions"]:
-            if p["book"] == "core":
+            if p["book"] in ("core", "metal"):
                 continue
             if p["book"] == "tom":
                 if p["entry_date"][:7] != self._date(t)[:7] and k >= C.TOM["exit_day"]:
@@ -181,6 +184,28 @@ class Engine:
             orders.append({"action": "BUY", "ticker": tk, "book": book, "shares": n, "px": px,
                            "stop": round(stop, 2), "reason": why, "rvol": round(float(rv), 1)})
             held.add(tk); n_tot += 1; n_book[book] += 1; cash -= n * px
+        # top up to the minimum number of stocks with the best momentum/trend ranks
+        need = min(getattr(C, "MIN_EQUITY_POS", 0) - n_tot, C.MAX_POS["total"] - n_tot,
+                   C.MAX_POS["positional"] - n_book["positional"])
+        if need > 0:
+            comp = F.comp[t]
+            ok = np.isfinite(comp) & (comp >= 0.8) & (F.c[t] > F.sma200[t]) & F.elig[t] \
+                & ~F.gap_fail[t] & ~F.washout[t] & ~F.gap_down[t] & np.isfinite(F.atr[t])
+            for j in [j for j in np.argsort(-np.nan_to_num(comp, nan=-1)) if ok[j]]:
+                if need <= 0:
+                    break
+                tk = F.cols[j]
+                if tk in held or tk in queued or self.in_cooldown(tk, t):
+                    continue
+                px = float(F.c[t, j]); stop = px - C.ATR_MULT["positional"] * float(F.atr[t, j])
+                n = self.size("positional", px, stop, eq, cash, not bull, F.tv[t, j])
+                if n < 1:
+                    continue
+                orders.append({"action": "BUY", "ticker": tk, "book": "positional", "shares": n, "px": px,
+                               "stop": round(stop, 2), "bear": not bull,
+                               "reason": f"Top-up to {C.MIN_EQUITY_POS} holdings: momentum/trend rank in top {100 - comp[j] * 100:.0f}%"})
+                held.add(tk); n_tot += 1; n_book["positional"] += 1; cash -= n * px; need -= 1
+        cash = self._metal_orders(t, eq, cash, orders)
         etf = C.TOM["etf"]
         if (C.TOM["enabled"] and left == C.TOM["enter_days_left"] and etf in F.cols
                 and not any(p["book"] == "tom" for p in S["positions"])
@@ -195,6 +220,35 @@ class Engine:
                     cash -= n * px
         orders += self._core_orders(t, eq, cash, bull)
         return orders
+
+    def _metal_orders(self, t, eq, cash, orders):
+        """Gold/silver ETFs: held while the close is above the N-day average."""
+        F, S = self.F, self.S
+        M = getattr(C, "METALS", {})
+        if not M.get("enabled"):
+            return cash
+        for etf in M["etfs"]:
+            if etf not in F.cols:
+                continue
+            j = F.col(etf)
+            px = self._px(F.c, t, j)
+            win = F.c[max(0, t - M["sma"] + 1):t + 1, j]
+            if px is None or np.isfinite(win).sum() < M["sma"] * 0.9:
+                continue
+            avg = float(np.nanmean(win))
+            cur = next((p for p in S["positions"] if p["ticker"] == etf), None)
+            if cur and px < avg:
+                orders.append({"action": "SELL", "ticker": etf, "book": "metal", "shares": cur["shares"],
+                               "reason": f"Closed below its {M['sma']}-day average"})
+                cash += cur["shares"] * px
+            elif not cur and px > avg:
+                n = int(min(M["weight"] * eq, cash * 0.995) // px)
+                if n >= 1:
+                    orders.append({"action": "BUY", "ticker": etf, "book": "metal", "shares": n, "px": px,
+                                   "stop": round(px * 0.5, 2),
+                                   "reason": f"Above its {M['sma']}-day average (trend up)"})
+                    cash -= n * px
+        return cash
 
     def _core_orders(self, t, eq, cash, bull):
         F, S = self.F, self.S
@@ -241,7 +295,7 @@ class Engine:
                 continue
             if o["ticker"] in self.held():
                 continue
-            if o["book"] not in ("tom", "core") and (self.count() >= C.MAX_POS["total"] or self.count(o["book"]) >= C.MAX_POS[o["book"]]):
+            if o["book"] not in NON_EQ and (self.count() >= C.MAX_POS["total"] or self.count(o["book"]) >= C.MAX_POS[o["book"]]):
                 continue
             n = min(o["shares"], int(self.S["cash"] * 0.995 // px))
             if n < 1:
@@ -260,7 +314,7 @@ class Engine:
         why_flag = {"gap_fail": "Gap-up failed (avoid signal)", "washout": "High-volume washout (avoid signal)",
                     "gap_down": "Large gap-down (avoid signal)"}
         for p in S["positions"]:
-            if p["book"] in ("tom", "core"):
+            if p["book"] in NON_EQ:
                 continue
             j = F.col(p["ticker"])
             reason = None
@@ -280,6 +334,8 @@ class Engine:
         n_tot = self.count(exclude=selling)
         n_pos = self.count("positional", exclude=selling)
         free = min(C.MAX_POS["positional"] - n_pos, C.MAX_POS["total"] - n_tot)
+        if getattr(C, "MIN_EQUITY_POS", 0):
+            free = 0                       # positional buys come from the pre-close top-up instead
         bear = not bool(F.bull[t])
         if free > 0:
             comp = F.comp[t]

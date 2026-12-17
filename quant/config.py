@@ -12,11 +12,15 @@ BEAR_RISK_MULT = 0.5         # positional risk is halved in a bear regime
 # Fast-churn mode (Div, 27 Nov 2026): nothing held longer than 7 calendar days (5 sessions).
 # The 6-month momentum book is switched off; capacity goes to breakouts and BTST.
 # More trades (Div, 17 Dec 2026): 5 swing + 5 BTST slots, was 2 + 3; weight cap 10% (was 25%) so all fit in cash
-MAX_POS = {"total": 10, "positional": 0, "swing": 5, "btst": 5}
+MAX_POS = {"total": 10, "positional": 7, "swing": 5, "btst": 5}
+# Minimum holdings (Div, 17 Dec 2026): if signals leave fewer than this many stocks held, the pre-close
+# run tops up with the highest-ranked momentum/trend stocks (positional book, 5-session hold).
+# The old after-close positional entries stay off; the top-up replaces them.
+MIN_EQUITY_POS = 7
 MAX_WEIGHT = 0.10            # no position above 10% of equity
 
 # Holding periods (trading days) — from the edge-decay study
-HOLD = {"positional": 5, "swing": 5, "btst": 1, "tom": 5, "core": 9999}
+HOLD = {"positional": 5, "swing": 5, "btst": 1, "tom": 5, "core": 9999, "metal": 9999}
 
 # Stops: multiple of 20-day ATR below entry (BTST uses the signal day's low)
 ATR_MULT = {"positional": 3.0, "swing": 2.5}
@@ -46,6 +50,10 @@ USE_PRICE_STOP = {"positional": True, "swing": True, "btst": False}
 TOM = {"enabled": True, "etf": "MID150BEES", "weight": 0.5, "bull_only": True,
        "enter_days_left": 2, "exit_day": 3}
 COST_PCT["ETF"] = 0.002
+
+# Gold and silver ETFs (Div, 17 Dec 2026): hold each at a fixed share of the book while its close is
+# above its N-day average; sell on a close below. Not counted in the equity position limits.
+METALS = {"enabled": True, "etfs": ["GOLDBEES", "SILVERBEES"], "weight": 0.10, "sma": 50}
 
 # Regime filter. mode "sma200": bull when index > 200-day avg.
 # "fast": also bull when index > 50-day avg and that avg is rising (re-enters V-shaped recoveries sooner).

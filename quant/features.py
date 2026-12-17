@@ -34,7 +34,7 @@ class Features:
         o, h, l, c, v = P["o"], P["h"], P["l"], P["c"], P["v"]
         self.index, self.cols = c.index, list(c.columns)
         self.seg = seg.reindex(self.cols).fillna("SMALL").values
-        self.seg = np.array(["ETF" if c_ in (C.TOM["etf"], C.CORE["etf"]) else s_ for c_, s_ in zip(self.cols, self.seg)], dtype=object)
+        self.seg = np.array(["ETF" if c_ in (C.TOM["etf"], C.CORE["etf"], *C.METALS["etfs"]) else s_ for c_, s_ in zip(self.cols, self.seg)], dtype=object)
         cc = np.log(c / c.shift(1)); cc[cc.abs() > np.log(1.4)] = np.nan
         gap = np.log(o / c.shift(1)); gap[gap.abs() > np.log(1.3)] = np.nan
         gapr = np.expm1(gap); ret1 = np.expm1(cc)
@@ -55,7 +55,7 @@ class Features:
         if mc is not None and getattr(C, "MIN_MCAP_CR", 0):
             big = pd.Series({x: mc.get(x, 0) >= C.MIN_MCAP_CR for x in c.columns})
             elig = elig & big.reindex(c.columns).fillna(False).values[None, :]
-        for x in [C.TOM["etf"], C.CORE["etf"]]:
+        for x in [C.TOM["etf"], C.CORE["etf"], *C.METALS["etfs"]]:
             if x in elig.columns:
                 elig[x] = False            # the ETF is only a vehicle, never a stock signal
 

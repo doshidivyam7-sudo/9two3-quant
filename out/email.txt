@@ -1,17 +1,27 @@
 9two3 Quant Desk — pre-close run, 2026-12-17
-Regime: Bull (mid/small-cap index +0.6% vs 200-day avg)
-Paper book: Rs 1,005,450 (+0.54% since start), 1 positions, cash Rs 915,438
+Regime: Bull (mid/small-cap index +0.5% vs 200-day avg)
+Paper book: Rs 1,005,372 (+0.54% since start), 1 positions, cash Rs 915,438
 
 ACTIONS
-- Today, last 30 min: SELL 130 SUPRIYA [BTST (overnight)] ref Rs 692.40
+- Today, last 30 min: SELL 130 SUPRIYA [BTST (overnight)] ref Rs 691.80
     Why: BTST exit at next-day close.
 - Today, last 30 min: BUY 200 SETL [Swing (≈4 weeks)] ref Rs 501.80, stop Rs 451.72, risk Rs 10,016
     Why: Fresh 52-week high on volume. Time stop around 2026-12-24 (5 sessions); exit earlier on an avoid signal or a close below the stop
-- Today, last 30 min: BUY 490 ITCHOTELS [Swing (≈4 weeks)] ref Rs 204.83, stop Rs 189.64, risk Rs 7,443
+- Today, last 30 min: BUY 491 ITCHOTELS [Swing (≈4 weeks)] ref Rs 204.70, stop Rs 189.51, risk Rs 7,458
     Why: Fresh 52-week high on volume. Time stop around 2026-12-24 (5 sessions); exit earlier on an avoid signal or a close below the stop
+- Today, last 30 min: BUY 155 GREAVESCOT [Positional (≈6 months)] ref Rs 382.40, stop Rs 317.83, risk Rs 10,008
+    Why: Top-up to 7 holdings: momentum/trend rank in top 5%. Time stop around 2026-12-24 (5 sessions); exit earlier on an avoid signal or a close below the stop
+- Today, last 30 min: BUY 89 APLLTD [Positional (≈6 months)] ref Rs 1,128.30, stop Rs 1,024.02, risk Rs 9,281
+    Why: Top-up to 7 holdings: momentum/trend rank in top 6%. Time stop around 2026-12-24 (5 sessions); exit earlier on an avoid signal or a close below the stop
+- Today, last 30 min: BUY 44 GMMPFAUDLR [Positional (≈6 months)] ref Rs 1,600.50, stop Rs 1,372.17, risk Rs 10,047
+    Why: Top-up to 7 holdings: momentum/trend rank in top 7%. Time stop around 2026-12-24 (5 sessions); exit earlier on an avoid signal or a close below the stop
+- Today, last 30 min: BUY 109 ICIL [Positional (≈6 months)] ref Rs 701.75, stop Rs 610.05, risk Rs 9,995
+    Why: Top-up to 7 holdings: momentum/trend rank in top 7%. Time stop around 2026-12-24 (5 sessions); exit earlier on an avoid signal or a close below the stop
+- Today, last 30 min: BUY 42 COFORGE [Positional (≈6 months)] ref Rs 2,255.00, stop Rs 2,021.15, risk Rs 9,822
+    Why: Top-up to 7 holdings: momentum/trend rank in top 8%. Time stop around 2026-12-24 (5 sessions); exit earlier on an avoid signal or a close below the stop
 
 OPEN POSITIONS
-- SUPRIYA [BTST (overnight)] 130 @ 651.20 → 692.40 (+6.3%), stop 615.00, 1 sessions left
+- SUPRIYA [BTST (overnight)] 130 @ 651.20 → 691.80 (+6.2%), stop 615.00, 1 sessions left
 
 Model suggestions for your own decisions, not advice. You place every order yourself.
 

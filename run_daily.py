@@ -38,6 +38,8 @@ def get_data(partial_ok):
         tick = tick + [C.TOM["etf"]]
     if C.CORE["enabled"]:
         tick = tick + [C.CORE["etf"]]
+    if C.METALS["enabled"]:
+        tick = tick + [x for x in C.METALS["etfs"] if x not in tick]
     start = (now_ist().date() - dt.timedelta(days=800)).isoformat()
     import pickle
     cache = os.environ.get("QUANT_CACHE")
