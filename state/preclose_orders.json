@@ -1,7 +1,7 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "partial": true,
- "generated_at": "2026-12-16T14:41+05:30",
+ "generated_at": "2026-12-17T14:40+05:30",
  "orders": [
   {
    "action": "SELL",
@@ -12,23 +12,23 @@
   },
   {
    "action": "BUY",
-   "ticker": "DATAPATTNS",
+   "ticker": "SETL",
    "book": "swing",
-   "shares": 3,
-   "px": 4954.10009765625,
-   "stop": 4459.83,
+   "shares": 30,
+   "px": 501.79998779296875,
+   "stop": 451.72,
    "reason": "Fresh 52-week high on volume",
-   "rvol": 11.9
+   "rvol": 3.6
   },
   {
    "action": "BUY",
-   "ticker": "ASTERDM",
+   "ticker": "ITCHOTELS",
    "book": "swing",
-   "shares": 22,
-   "px": 874.0999755859375,
-   "stop": 807.19,
+   "shares": 99,
+   "px": 204.0,
+   "stop": 188.81,
    "reason": "Fresh 52-week high on volume",
-   "rvol": 2.2
+   "rvol": 2.0
   }
  ]
 }

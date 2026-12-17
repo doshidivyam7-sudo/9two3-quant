@@ -1,20 +1,19 @@
-9two3 Quant Desk — pre-close run, 2026-12-16
-Regime: Bull (mid/small-cap index +0.5% vs 200-day avg)
-Paper book: Rs 100,604 (+0.60% since start), 1 positions, cash Rs 91,544
+9two3 Quant Desk — pre-close run, 2026-12-17
+Regime: Bull (mid/small-cap index +0.6% vs 200-day avg)
+Paper book: Rs 100,540 (+0.54% since start), 1 positions, cash Rs 91,544
 
 ACTIONS
-- Today, last 30 min: SELL 13 SUPRIYA [BTST (overnight)] ref Rs 696.95
+- Today, last 30 min: SELL 13 SUPRIYA [BTST (overnight)] ref Rs 692.00
     Why: BTST exit at next-day close.
-- Today, last 30 min: BUY 3 DATAPATTNS [Swing (≈4 weeks)] ref Rs 4,954.10, stop Rs 4,459.83, risk Rs 1,483
-    Why: Fresh 52-week high on volume. Time stop around 2026-12-23 (5 sessions); exit earlier on an avoid signal or a close below the stop
-- Today, last 30 min: BUY 22 ASTERDM [Swing (≈4 weeks)] ref Rs 874.10, stop Rs 807.19, risk Rs 1,472
-    Why: Fresh 52-week high on volume. Time stop around 2026-12-23 (5 sessions); exit earlier on an avoid signal or a close below the stop
+- Today, last 30 min: BUY 30 SETL [Swing (≈4 weeks)] ref Rs 501.80, stop Rs 451.72, risk Rs 1,502
+    Why: Fresh 52-week high on volume. Time stop around 2026-12-24 (5 sessions); exit earlier on an avoid signal or a close below the stop
+- Today, last 30 min: BUY 99 ITCHOTELS [Swing (≈4 weeks)] ref Rs 204.00, stop Rs 188.81, risk Rs 1,504
+    Why: Fresh 52-week high on volume. Time stop around 2026-12-24 (5 sessions); exit earlier on an avoid signal or a close below the stop
 
 OPEN POSITIONS
-- SUPRIYA [BTST (overnight)] 13 @ 651.20 → 696.95 (+7.0%), stop 615.00, 1 sessions left
+- SUPRIYA [BTST (overnight)] 13 @ 651.20 → 692.00 (+6.3%), stop 615.00, 1 sessions left
 
 Model suggestions for your own decisions, not advice. You place every order yourself.
 
 ALSO SEEN IN SMALLER COMPANIES (under Rs 5,000 cr; for information only, not traded: in the 10-year test these lowered returns)
-- BTST gap-and-hold: BAJAJHCARE
-- fresh 52-week high: BAJAJHCARE, QUICKHEAL, PATELRMART
+- fresh 52-week high: HUBTOWN, SPAL
